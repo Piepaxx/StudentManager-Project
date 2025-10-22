@@ -1,8 +1,8 @@
 #include <iostream>
-#include <math.h>
 #include <list>
 #include <vector>
 #include <numeric>
+#include "MajorNames.h"
 #pragma once
 
 class Student
@@ -15,6 +15,7 @@ private:
     int an;
     std::vector<std::string> cursuri;
     std::vector<int> note;
+    MajorNames major;
 
 
 public:
@@ -25,6 +26,7 @@ public:
     std::string getNume() const {return nume;}
     int getAn() const {return an;}
     double getMedie() const;
+    MajorNames getmajor() const {return major;};
     
 
     
