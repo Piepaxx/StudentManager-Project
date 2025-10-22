@@ -1,5 +1,6 @@
 #include <iostream>
 #include <list>
+#include <map>
 #include "Student.h"
 #pragma once
 
@@ -10,8 +11,8 @@ private:
     
 public:
     
-    static void show_student_list(const std::list<Student>& studentList);
-    static void order_by_grade(std::list<Student> studentList);
-    static void display_by_grade(std::list<Student>studentList);
+    static void show_student_list(const std::map<MajorNames, std::list<Student>>& studentList);
+    static void order_by_grade(std::map<MajorNames, std::list<Student>> studentList);
+    static void display_by_grade(std::map<MajorNames, std::list<Student>> studentList);
 };
 

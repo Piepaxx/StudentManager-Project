@@ -2,6 +2,7 @@
 #include "Student.h"
 #include "StudentListUtil.h"
 #include <list>
+#include <map>
 
 int main() {
 
@@ -15,7 +16,7 @@ int main() {
     std::cout<<"...................................................8.Exit...................................................."<<std::endl;
     std::cout<<std::endl<<std::endl;
     int optiune; 
-    std::list<Student> studentList;
+    std::map<MajorNames, std::list<Student>> studentList;
 
     do{
 
@@ -24,7 +25,7 @@ int main() {
         std::cout<<std::endl;
 
         switch (optiune){
-        case 1: {Student student;student.create_student(); studentList.push_back(student); break;}
+        case 1: {Student student;student.create_student(); studentList[student.getmajor()].push_back(student); break;}
         case 2: StudentListUtil::show_student_list(studentList); break;
         case 3: StudentListUtil::order_by_grade(studentList); break;
         case 4: StudentListUtil::display_by_grade(studentList); break;
